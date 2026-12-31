@@ -1,0 +1,8 @@
+.env
+.idea/
+.venv/
+venv/
+.ipynb_checkpoints/
+pycache/
+*.pyc
+29-PASSWORD_MANAGER/data.json
