@@ -6,3 +6,9 @@ venv/
 pycache/
 *.pyc
 29-PASSWORD_MANAGER/data.json
+build/
+dist/
+__pycache__/
+*.egg-info/
+venv/
+.venv/
