@@ -1,6 +1,2 @@
-*.html linguist-detectable=false
-*.htm linguist-detectable=false
-*.tex linguist-detectable=false
-*.sty linguist-detectable=false
-*.cls linguist-detectable=false
-*.ipynb linguist-detectable=false
+* linguist-detectable=false
+*.py linguist-detectable=true
