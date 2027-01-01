@@ -1,3 +1,4 @@
 *.html linguist-detectable=false
 *.tex linguist-detectable=false
 *.ipynb linguist-detectable=false
+Set-Content .gitattributes "*.html linguist-detectable=false`n*.htm linguist-detectable=false`n*.tex linguist-detectable=false`n*.sty linguist-detectable=false`n*.cls linguist-detectable=false`n*.ipynb linguist-detectable=false"
